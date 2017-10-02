@@ -1,4 +1,4 @@
 Min Topics
 
-* Advanced CMake Configuration
+* Advanced [CMake Configuration](CMake-Configuration)
 
