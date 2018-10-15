@@ -25,7 +25,17 @@ The only caveat is that Xcode will probably start complaining because Apple
 has deprecated 32-bit builds, though how harshly it complains will depend
 on your version of Xcode.
 
-The Min-DevKit, by default treats warnings as errors, so these warnings may prohibit you from building unless you change this default behavior. To do so you will need to find the string `-Werror` in the cmake scripts in the submodules and remove it.
+The Min-DevKit, by default, treats most warnings as errors. As a result, these warnings may prohibit you from building unless you change this default behavior. To do so you will need to find the string `-Werror` in the cmake scripts in the submodules and remove it.
+
+To check that your builds are actually producing universal binaries with both 32-bit and 64-bit architectures, you can use the `lipo` program on the command line. Here is an example -- you will need to substitute the correct path/name for the arguments to the `lipo` command.
+
+```
+lipo -info /Users/tim/Documents/Max\ 7/Packages/my_package/externals/my.object~.mxo/Contents/MacOS/my.object~ 
+Architectures in the fat file: /Users/tim/Documents/Max 7/Packages/my_package/externals/my.object~.mxo/Contents/MacOS/my.object~ are: x86_64 i386 
+```
+
+Sometimes CMake won't pick up and apply all the changes made in CMake files when you edit them. If you aren't seeing the expected results then delete your *build* folder and run CMake fresh to produce a new Xcode project.
+
 
 ## Windows: Using Alternate Toolchains
 
