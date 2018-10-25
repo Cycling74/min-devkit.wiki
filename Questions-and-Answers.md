@@ -1,3 +1,9 @@
+### I'm having problems building. What's my first step?
+
+Many problems building occur after updating the OS, or the version of Xcode / VisualStudio you use, or moving a folder to a new location, etc.
+
+When in doubt, delete your build and run CMake again to get a fresh one. This will address the majority of problems like this.
+
 
 ### What is a `number`? Why does it exist?
 
