@@ -10,6 +10,11 @@ Many problems building occur after updating the OS, or the version of Xcode / Vi
 When in doubt, delete your build and run CMake again to get a fresh one. This will address the majority of problems like this.
 
 
+### Do I have to develop a Min-based package in Max's packages folder? Or can I develop elsewhere and use an alias or junction?
+
+If you wish to use the launcher patch in Max's extra's menu, you must develop inside of Max's packages folder. The patcher-based interface does not work with file system aliases or junctions.
+
+
 ### What is a `number`? Why does it exist?
 
 Yes, you can use an old-fashioned `double`. Or a `float`. Wait, which one should you use? Which is better? Neither really says in English that it is a number. 
