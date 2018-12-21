@@ -1,3 +1,8 @@
+### What is the minimum supported version of Max for objects built with Min?
+
+Min officially supports Max 8 and later. You may be able to make objects work with Max 7 but earlier versions are not officially supported and breakages may occur without notice.
+
+
 ### I'm having problems building. What's my first step?
 
 Many problems building occur after updating the OS, or the version of Xcode / VisualStudio you use, or moving a folder to a new location, etc.
